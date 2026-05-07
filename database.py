@@ -54,4 +54,4 @@ def get_all_leads():
     leads = cursor.fetchall()
 
     connection.close()
-    return leads""
+    return leads
